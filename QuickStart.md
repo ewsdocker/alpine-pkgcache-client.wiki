@@ -104,6 +104,9 @@ After running the above command script, and using the settings indicated, the do
 
 ____  
 
+
+**ewsdocker/alpine-pkgcache-client:3.8.0**
+  
 The following _docker run_ command creates and starts a client container. It is automatically installed by the _lms-setup-alpine_ script, above:
 
     docker run -it \
@@ -122,6 +125,26 @@ To create and run the container, enter the following command on the console comm
 
 ____  
 
+**ewsdocker/alpine-pkgcache-client:latest**
+  
+The following _docker run_ command creates and starts a client container. It is automatically installed by the _lms-setup-alpine_ script, above:
+
+    docker run -it \
+               --rm \
+               --network=pkgnet \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace-alpine-pkgcache-client-latest:/workspace \
+               --mount source=pkgcache,target=/pkgcache \
+               --name=alpine-pkgcache-client-latest \
+           ewsdocker/alpine-pkgcache-client:latest  
+
+To create and run the container, enter the following command on the console command-line:
+
+    ~/.local/bin/alpine-pkgcache-client-latest  
+
+____  
+
 **Exiting the Interactive Shell**
 
 The interactive shell may be exited by entering **exit** at the _bash_ prompt, or running the following command from the docker host running the container  
@@ -130,7 +153,7 @@ The interactive shell may be exited by entering **exit** at the _bash_ prompt, o
 
 or  
 
-    docker stop alpine-pkgcache-client-3.8.0-v  
+    docker stop alpine-pkgcache-client-latest  
 
 The following messages will be output:  
 
