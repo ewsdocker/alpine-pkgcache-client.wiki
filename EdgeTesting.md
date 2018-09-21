@@ -18,13 +18,13 @@ Good luck.  Please remember that just because it is named **3.8.1** does **not**
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/alpine-nginx-client-3.8.1:/root \
-               --name=alpine-nginx-client-3.8.1 \
-           ewsdocker/alpine-nginx-client:3.8.1 lms-setup-alpine  
+               -v ${HOME}/.config/docker/alpine-pkgcache-client-3.8.1:/root \
+               --name=alpine-pkgcache-client-3.8.1 \
+           ewsdocker/alpine-pkgcache-client:3.8.1 lms-setup-alpine  
 
 optional step (clean up the **docker images**):
 
-    docker rmi ewsdocker/alpine-nginx-client:edge  
+    docker rmi ewsdocker/alpine-nginx-client:3.8.1  
 
 To create and run the container, the following should work from the command-line:
 

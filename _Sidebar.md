@@ -1,16 +1,16 @@
-[Home](https://github.com/ewsdocker/alpine-nginx-client/wiki)  
+[Home](https://github.com/ewsdocker/alpine-pkgcache-client/wiki)  
 
 ____  
 
-[QuickStart](https://github.com/ewsdocker/alpine-nginx-client/wiki/QuickStart)  
-[Bleeding-edge Testing](https://github.com/ewsdocker/alpine-nginx-client/wiki/EdgeTesting)    
-[Docker Tags](https://github.com/ewsdocker/alpine-nginx-client/wiki/DockerTags)  
+[QuickStart](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/QuickStart)  
+[Bleeding-edge Testing](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/EdgeTesting)    
+[Docker Tags](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/DockerTags)  
 ____  
 
 
-[Docker Image](https://hub.docker.com/r/ewsdocker/alpine-nginx-client)  
-[GitHub Source](https://github.com/ewsdocker/alpine-nginx-client)  
+[Docker Image](https://hub.docker.com/r/ewsdocker/alpine-pkgcache-client)  
+[GitHub Source](https://github.com/ewsdocker/alpine-pkgcache-client)  
 ____  
 
-[alpine-nginx-client License](https://github.com/ewsdocker/alpine-nginx-client/wiki/License)  
+[alpine-pkgcache-client License](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/License)  
 ____  
