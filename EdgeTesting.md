@@ -6,13 +6,13 @@ For the _very brave_, if an _edge_ tag is available, the following  instructions
 
 Good luck.  Please remember that just because it is named **3.8.1** does **not** mean that it is no longer bleeding-**edge**. Don't expect it to work.
 
-**ewsdocker/alpine-nginx-client:edge**  
+**ewsdocker/alpine-pkgcache-client:edge**  
 <ul>
 
 **edge** is the **Docker** tag for the **GitHub** development version, and future **Docker** release tag, **3.8.1**.
 
-    docker pull ewsdocker/alpine-nginx-client:edge
-    docker tag ewsdocker/alpine-nginx-client:edge ewsdocker/alpine-nginx-client:3.8.1
+    docker pull ewsdocker/alpine-pkgcache-client:edge
+    docker tag ewsdocker/alpine-pkgcache-client:edge ewsdocker/alpine-pkgcache-client:3.8.1
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
@@ -24,15 +24,15 @@ Good luck.  Please remember that just because it is named **3.8.1** does **not**
 
 optional step (clean up the **docker images**):
 
-    docker rmi ewsdocker/alpine-nginx-client:3.8.1  
+    docker rmi ewsdocker/alpine-pkgcache-client:3.8.1  
 
 To create and run the container, the following should work from the command-line:
 
-    ~/.local/bin/alpine-nginx-client-3.8.1  
+    ~/.local/bin/alpine-pkgcache-client-3.8.1  
 
 </ul>  
 
 
 ____  
 
-[QuickStart&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/alpine-nginx-client/wiki/QuickStart)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/alpine-nginx-client/wiki/DockerTags)  
+[QuickStart&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/QuickStart)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Docker Tags](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/DockerTags)  
