@@ -42,4 +42,4 @@ The following table shows the relationship between the tumblr **Docker Tag**, **
 
 ____  
 
-[Bleeding-edge Testing&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/EdgeTesting)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/)
+[Bleeding-edge Testing&nbsp;&nbsp;<==&nbsp;&nbsp;PREVIOUS](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/EdgeTesting)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/)
