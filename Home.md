@@ -27,7 +27,7 @@ ____
     <tr>
       <th>Docker Tag</th>
       <th>Git Version</th>
-      <th>alpine-nginx-client Version</th>
+      <th>alpine-nginx-client</th>
     </tr>
   </thead>
   <tbody>
