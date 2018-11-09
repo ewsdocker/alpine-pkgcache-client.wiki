@@ -1,7 +1,14 @@
-### ewsdocker/alpine-pkgcache-client:3.8.0
+### ewsdocker/alpine-pkgcache-client:3.8.1
 
 **ewsdocker/alpine-pkgcache-client** is a simple **Alpine Linux**-based **Docker** image designed as a console interface to maintain the data and configuration files used by **ewsdocker/alpine-nginx-pkgcache**.  
-  
+____  
+**About pkgcache**  
+
+<ul>  
+<b>alpine-nginx-pkgcache</b> provides a method, using only existing Docker containers and Docker resources, to add files to a permanent file-cache and retrieve selected files from the file-cache by a running <b>Docker build</b> process.  
+</ul>  
+
+Learn about the <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/pkgcache">pkgcache</a> project on the [Advanced Docker Concepts - pkgcache](https://github.com/ewsdocker/ewsdocker.github.io/wiki/pkgcache) Wiki page.  
 
 <table border=1>
   <tr>
@@ -13,8 +20,6 @@
     &nbsp;&nbsp;</td>
   </tr>
 </table>  
-
-____  
 
 **Continue to [Quick Start](https://github.com/ewsdocker/alpine-pkgcache-client/wiki/QuickStart)** to install, customize and run **ewsdocker/alpine-pkgcache-client** !
 ____  
@@ -31,23 +36,24 @@ ____
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <th>latest</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+    </tr>
+    <tr>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+    </tr>
+    <tr><th colspan=3>&nbsp;</th></tr>
     <tr>
       <th>edge</th>
       <th>3.8.1</th>
       <th>3.8.0</th>
     </tr>
-    <tr>
-      <th>latest</th>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-    </tr>
-    <tr>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-    </tr>
-    <tr><th colspan=4>&nbsp;</th></tr>
+    <tr><th colspan=3>&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  
