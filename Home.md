@@ -1,4 +1,4 @@
-### ewsdocker/alpine-pkgcache-client:3.8.1
+### ewsdocker/alpine-pkgcache-client:3.10.0
 
 **ewsdocker/alpine-pkgcache-client** is a simple **Alpine Linux**-based **Docker** image designed as a console interface to maintain the data and configuration files used by **ewsdocker/alpine-nginx-pkgcache**.  
 ____  
@@ -39,19 +39,19 @@ ____
     <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>latest</th>
-      <th>3.8.1</th>
-      <th>3.8.1</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
     </tr>
     <tr>
-      <th>3.8.1</th>
-      <th>3.8.1</th>
-      <th>3.8.1</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
     </tr>
     <tr><th colspan=3>&nbsp;</th></tr>
     <tr>
       <th>edge</th>
-      <th>3.8.1</th>
-      <th>3.8.0</th>
+      <th>3.10.1</th>
+      <th>3.10.0</th>
     </tr>
     <tr><th colspan=3>&nbsp;</th></tr>
   </tbody>

@@ -1,1 +1,1 @@
-By Jay Wheeler, 2018-09-21. Copyright © EarthWalk Software. Last modified 2018-11-09.
+By Jay Wheeler, 2020-04-11. Copyright © EarthWalk Software. Last modified 2020-04-11.

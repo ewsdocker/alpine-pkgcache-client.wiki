@@ -23,16 +23,16 @@ ____
            ewsdocker/alpine-pkgcache-client:latest lms-setup-alpine  
 
 ____  
-**ewsdocker/alpine-pkgcache-client:3.8.1**
+**ewsdocker/alpine-pkgcache-client:3.10.0**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/alpine-pkgcache-client-3.8.1:/root \
-               --name=alpine-pkgcache-client-3.8.1 \
-           ewsdocker/alpine-pkgcache-client:3.8.1 lms-setup-alpine  
+               -v ${HOME}/.config/docker/alpine-pkgcache-client-3.10.0:/root \
+               --name=alpine-pkgcache-client-3.10.0 \
+           ewsdocker/alpine-pkgcache-client:3.10.0 lms-setup-alpine  
 
 ____  
 Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
@@ -60,7 +60,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root<br>&nbsp;</td>
-   <td>~/.config/docker/alpine-pkgcache-client-3.8.1 or<br>
+   <td>~/.config/docker/alpine-pkgcache-client-3.10.0 or<br>
        ~/.config/docker/alpine-pkgcache-client-latest
   </tr>
  </tbody>
@@ -84,7 +84,7 @@ The following table shows the setting of container value(s):
 
   <tr>
    <td>LMSBUILD_VERSION</td>
-   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/alpine-pkgcache-client:3.8.1 ewsdocker/alpine-pkgcache-client:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
+   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/alpine-pkgcache-client:3.10.0 ewsdocker/alpine-pkgcache-client:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
   </tr>
 
  </tbody>
@@ -119,7 +119,7 @@ To create and run the container, enter the following command on the console comm
     ~/.local/bin/alpine-pkgcache-client-latest  
 
 ____  
-**ewsdocker/alpine-pkgcache-client:3.8.1**
+**ewsdocker/alpine-pkgcache-client:3.10.0**
   
 The following _docker run_ command creates and starts a client container. It is automatically installed by the _lms-setup-alpine_ script, above:
 
@@ -128,21 +128,21 @@ The following _docker run_ command creates and starts a client container. It is 
                --network=pkgnet \
                -v /etc/localtime:/etc/localtime:ro \
                -v ${HOME}/source:/source \
-               -v ${HOME}/workspace-alpine-pkgcache-client-3.8.1:/workspace \
+               -v ${HOME}/workspace-alpine-pkgcache-client-3.10.0:/workspace \
                --mount source=pkgcache,target=/pkgcache \
-               --name=alpine-pkgcache-client-3.8.1 \
-           ewsdocker/alpine-pkgcache-client:3.8.1  
+               --name=alpine-pkgcache-client-3.10.0 \
+           ewsdocker/alpine-pkgcache-client:3.10.0  
 
 To create and run the container, enter the following command on the console command-line:
 
-    ~/.local/bin/alpine-pkgcache-client-3.8.1  
+    ~/.local/bin/alpine-pkgcache-client-3.10.0  
 
 ____  
 #### Exiting the Interactive Shell
 
 The interactive shell may be exited by entering **exit** at the _bash_ prompt, or running the following command from the docker host running the container  
 
-    docker stop alpine-pkgcache-client-3.8.1   
+    docker stop alpine-pkgcache-client-3.10.0   
 
 or  
 

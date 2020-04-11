@@ -14,21 +14,20 @@ The following table shows the relationship between the tumblr **Docker Tag**, **
     <tr><th colspan=3><br>Newest Release</th></tr>
     <tr>
       <th>latest</th>
-      <th>3.8.1</th>
-      <th>3.8.1</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
     </tr>
     <tr>
-      <th>3.8.1</th>
-      <th>3.8.1</th>
-      <th>3.8.1</th>
-    </tr>
-    <tr><th colspan=3><br>Edge</th></tr>
-    <tr>
-      <th>edge</th>
-      <th>3.8.1</th>
-      <th>3.8.0</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
     </tr>
     <tr><th colspan=3><br>History</th></tr>
+    <tr>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
+    </tr>
     <tr>
       <th>3.8.1</th>
       <th>3.8.1</th>
